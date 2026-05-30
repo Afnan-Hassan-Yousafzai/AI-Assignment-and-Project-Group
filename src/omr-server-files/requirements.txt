@@ -1,0 +1,10 @@
+numpy
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+easyocr
+pyzbar
+pandas
+openpyxl
+PyMuPDF
