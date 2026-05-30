@@ -266,7 +266,6 @@ pip install -r requirements.txt
 # 6. Start the FastAPI Server
 uvicorn main:app --host 0.0.0.0 --port 7860 --reload
 ```
-*(Update your Flutter app's base URL to your deployed Hugging Face URL or Localhost).*
 
 #### 🔵 STEP 3: Frontend Setup (Flutter Mobile App)
 *Ensure you have the Flutter SDK installed. Open a **NEW** terminal window so your backend keeps running.*
@@ -293,7 +292,6 @@ flutter build web --release
 ```
 
 #### 🐳 STEP 4: Alternative Backend Setup (Docker / Hugging Face)
-*Hugging Face Spaces uses Docker to build the Python environment automatically.*
 
 ```bash
 # 1. Ensure you are in the backend folder
@@ -358,6 +356,11 @@ If you want to understand or modify the backend code, here is what each core fil
 ## 👨‍💻 Author & License
 
 **GitHub:** [@Afnan-Hassan-Yousafzai](https://github.com/Afnan-Hassan-Yousafzai)  
+
+**GitHub:** [@Noor Ul Ain Jadoon](https://github.com/noorjadoonn)
+
+**GitHub:** [@Areeba Shakeel Siddiqi](https://github.com/areebashakeelsiddiqi)
+
 **License:** This project is licensed under the MIT License.
 
 *Designed for accuracy. Built for speed. Ready for real academic workflows.* ⭐ **If you like this project, give it a star on GitHub!** ⭐
