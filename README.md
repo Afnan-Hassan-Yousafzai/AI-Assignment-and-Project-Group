@@ -49,7 +49,7 @@ This cross-platform project utilizes **Flutter** for the mobile/web interface, *
 | 🌐 Web App (Netlify) | [Open OMR Lab Web App](https://omrlab.netlify.app) |
 | 📱 Android APK | [Download OMR Lab APK](https://drive.google.com/file/d/1abMEG5zqIiVL26Dyv92vXFpVxRZVxuno/view?usp=drivesdk) |
 | 🎥 Demo Video | [Watch Demo Video](https://drive.google.com/file/d/1y_luHk-qs8JwQzN1u0QvvRwbt_Ki4HKK/view?usp=drivesdk) |
-| 📸 Screenshots | [View Screenshots Folder](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/tree/main/sample) |
+| 📸 Screenshots | [View Screenshots Folder](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/tree/main/output) |
 | 💻 GitHub Repo | [View Source Code](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/) |
 
 ## 🗂️ Complete Project Assets & Downloads
@@ -155,12 +155,15 @@ flowchart TD
 
 ```text
 AI-Assignment-and-Project-Group/
+|__ demo/
+│   └── 16 MCQS Screen Shots
+│   ├── 40 MCQS Screen Shots 
+│   └── 4ZIP Result Images
 ├── sample/                
 │   ├── ..
 │   ├── 16 MCQS PDFS
-│   └── 16 MCQS ScreenShots
 │   ├── 40 MCQS PDFS
-│   └── 40 MCQS ScreenShots
+│   └── ZIP Files
 |   
 ├── src/                    
 │   └── flutter-web-and-app-files
@@ -180,10 +183,18 @@ AI-Assignment-and-Project-Group/
 |   |                   └── pubspec.lock
 |   |                   └── pubspec.yaml
 │   └── omr-server-files
-|                       └── Dockerfile
-|                       └── main.py
-|                       └── requirements.txt
-├── .DS_Store/               
+|   |                   └── Dockerfile
+|   |                    └── main.py
+|   |                   └── requirements.txt
+|   |
+|   |__ Final Report.docx
+|
+├── output                       
+|       └── ARTIFICIAL_INTELLIGENCE_QUIZ_4_20260530_184616 (1).xlsx
+|       └── Standard_Quiz_20260530_190648.xlsx
+|       └── Standard_Quiz_20260530_191150.xlsx
+|
+|       
 └── README.md               
 ```
 ## 🏆 Assignment Achievements (Score: 130/100)
