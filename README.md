@@ -221,20 +221,20 @@ AI-Assignment-and-Project-Group/
 
 ## 🚦 How to Get Started (Choose Your Path)
 
-### 🌐 1. For Web Users (Quickest Access)
+### 🌐 1. For Web Users (Quickest Access):
 1. **Visit the Portal:** Go to [OMR Lab Web App](https://omrlab.netlify.app/).
 2. **Secure Registration:** Sign up using your email address (Powered by Firebase).
 3. **Verify Account:** Check your inbox/spam for the verification link.
 4. **Login & Grade:** Click the link, login, and start uploading OMR sheets!
 
-### 📱 2. For Android Users (On-the-Go Scanning)
+### 📱 2. For Android Users (On-the-Go Scanning):
 1. **Download the App:** [Download OMR Lab APK](https://drive.google.com/file/d/1abMEG5zqIiVL26Dyv92vXFpVxRZVxuno/view?usp=drivesdk).
 2. **Install:** Locate the APK in your file manager and install it.
 3. **Scan & Evaluate:** Login and use your phone's camera to process sheets in real-time.
 
 ---
 
-### 💻 3. For Developers (Complete Master Setup Guide)
+### 💻 3. For Developers:
 
 If you want to clone the repository and run the project locally, you will need to start both the **Python Backend** and the **Flutter Frontend**. Follow this step-by-step master guide.
 
@@ -318,7 +318,6 @@ docker run -p 7860:7860 omr-lab
 ---
 
 ## 📦 File Breakdown & Architecture
-If you want to understand or modify the backend code, here is what each core file does:
 
 * **`requirements.txt` (Dependency Manager):**
   This file holds the master list of all libraries needed. Running `pip install -r requirements.txt` installs everything in one go: `fastapi`, `uvicorn` (Server), `opencv-python-headless` (Image processing), `easyocr` (Text extraction), `pyzbar` (QR decoding), and `pandas`/`openpyxl` (Excel reports).
