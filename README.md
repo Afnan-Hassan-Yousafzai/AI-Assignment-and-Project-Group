@@ -47,10 +47,29 @@ This cross-platform project utilizes **Flutter** for the mobile/web interface, *
 | Platform | Link |
 |---|---|
 | 🌐 Web App (Netlify) | [Open OMR Lab Web App](https://omrlab.netlify.app) |
-| 📱 Android APK | [Download OMR Lab APK](https://drive.google.com/file/d/1M-9wOpQinsvpd0QmeG6lq_rbW9ld7J1d/view?usp=drivesdk) |
+| 📱 Android APK | [Download OMR Lab APK](https://drive.google.com/file/d/1abMEG5zqIiVL26Dyv92vXFpVxRZVxuno/view?usp=drivesdk) |
 | 🎥 Demo Video | [Watch Demo Video](https://drive.google.com/file/d/1y_luHk-qs8JwQzN1u0QvvRwbt_Ki4HKK/view?usp=drivesdk) |
 | 📸 Screenshots | [View Screenshots Folder](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/tree/main/sample) |
 | 💻 GitHub Repo | [View Source Code](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/) |
+
+## 🗂️ Complete Project Assets & Downloads
+
+All project files, demo videos, compiled APKs, and web outputs are centralized in our master Google Drive directory. You can browse everything at once or use the specific links below:
+
+👉 **[Access the Master Drive Directory](https://drive.google.com/drive/folders/17YDVrfsMMEI-sCtVNIqnZ_GXnhQvLySZ?usp=drive_link)**
+
+### 📱 Android Application Assets
+| Asset Type | Description | Link |
+| :--- | :--- | :--- |
+| 📦 **App APK** | Installable Android Application (`app-release.apk`) | [Download APK](https://drive.google.com/file/d/1abMEG5zqIiVL26Dyv92vXFpVxRZVxuno/view?usp=drivesdk) |
+| 🎥 **Demo Video 1** | App scanning a 16-Question OMR Sheet | [Watch Video](https://drive.google.com/file/d/1_NXyMd-lZu9vMn3DvSSGJ6L8yjQTJz_b/view?usp=drivesdk) |
+| 🎥 **Demo Video 2** | Full App Walkthrough (Scanning + Features) | [Watch Video](https://drive.google.com/file/d/1pUmfQYfyLRbZaIgQc7cjFQRYBknxbteA/view?usp=drivesdk) |
+
+### 🌐 Web Platform Assets
+| Asset Type | Description | Link |
+| :--- | :--- | :--- |
+| 🎥 **Web Demo** | Complete Web Portal Walkthrough Video | [Watch Video](https://drive.google.com/file/d/1y_luHk-qs8JwQzN1u0QvvRwbt_Ki4HKK/view?usp=drivesdk) |
+| 📁 **Web Output** | Flutter Web Compiled Output Files | [View Folder](https://drive.google.com/drive/folders/1Cd0fVqPkggbGh2Jrs033dUU9aJJywwmQ) |
 
 ---
 
@@ -198,7 +217,7 @@ AI-Assignment-and-Project-Group/
 4. **Login & Grade:** Click the link, login, and start uploading OMR sheets!
 
 ### 📱 2. For Android Users (On-the-Go Scanning)
-1. **Download the App:** [Download OMR Lab APK](https://drive.google.com/file/d/1M-9wOpQinsvpd0QmeG6lq_rbW9ld7J1d/view?usp=drivesdk).
+1. **Download the App:** [Download OMR Lab APK](https://drive.google.com/file/d/1abMEG5zqIiVL26Dyv92vXFpVxRZVxuno/view?usp=drivesdk).
 2. **Install:** Locate the APK in your file manager and install it.
 3. **Scan & Evaluate:** Login and use your phone's camera to process sheets in real-time.
 
